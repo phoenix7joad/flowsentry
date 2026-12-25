@@ -1,0 +1,301 @@
+{
+ "public only": {
+  "test network": {
+   "benign": {
+    "flows": 4318,
+    "blocked": 0.0862,
+    "by_slow": 0.0521,
+    "packets": 4
+   },
+   "brute-force": {
+    "flows": 3797,
+    "blocked": 1.0,
+    "by_slow": 0.0176,
+    "packets": 1
+   },
+   "http-flood": {
+    "flows": 2931,
+    "blocked": 0.9908,
+    "by_slow": 0.0031,
+    "packets": 1
+   },
+   "port-scan": {
+    "flows": 4338,
+    "blocked": 0.0,
+    "by_slow": 0.0,
+    "packets": null
+   },
+   "slowloris": {
+    "flows": 4402,
+    "blocked": 1.0,
+    "by_slow": 0.0036,
+    "packets": 1
+   },
+   "udp-flood": {
+    "flows": 2886,
+    "blocked": 0.0,
+    "by_slow": 0.0,
+    "packets": null
+   }
+  },
+  "public": {
+   "benign": {
+    "flows": 29915,
+    "blocked": 0.0008,
+    "by_slow": 0.0003,
+    "packets": 4
+   },
+   "bot": {
+    "flows": 5998,
+    "blocked": 0.9972,
+    "by_slow": 0.1325,
+    "packets": 1
+   },
+   "dos-goldeneye": {
+    "flows": 6225,
+    "blocked": 0.9897,
+    "by_slow": 0.0021,
+    "packets": 1
+   },
+   "dos-hulk": {
+    "flows": 6225,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "dos-slowhttptest": {
+    "flows": 6000,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "dos-slowloris": {
+    "flows": 5991,
+    "blocked": 0.9972,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "ftp-brute-force": {
+    "flows": 6000,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "ssh-brute-force": {
+    "flows": 6001,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "web-attacks": {
+    "flows": 168,
+    "blocked": 1.0,
+    "by_slow": 0.2024,
+    "packets": 2
+   }
+  }
+ },
+ "test network only": {
+  "test network": {
+   "benign": {
+    "flows": 4318,
+    "blocked": 0.0044,
+    "by_slow": 0.0007,
+    "packets": 4
+   },
+   "brute-force": {
+    "flows": 3797,
+    "blocked": 1.0,
+    "by_slow": 0.0111,
+    "packets": 1
+   },
+   "http-flood": {
+    "flows": 2931,
+    "blocked": 1.0,
+    "by_slow": 0.0109,
+    "packets": 1
+   },
+   "port-scan": {
+    "flows": 4338,
+    "blocked": 0.9979,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "slowloris": {
+    "flows": 4402,
+    "blocked": 1.0,
+    "by_slow": 0.0057,
+    "packets": 1
+   },
+   "udp-flood": {
+    "flows": 2886,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   }
+  },
+  "public": {
+   "benign": {
+    "flows": 29915,
+    "blocked": 0.0553,
+    "by_slow": 0.0388,
+    "packets": 4
+   },
+   "bot": {
+    "flows": 5998,
+    "blocked": 0.2161,
+    "by_slow": 0.0017,
+    "packets": 1
+   },
+   "dos-goldeneye": {
+    "flows": 6225,
+    "blocked": 0.9815,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "dos-hulk": {
+    "flows": 6225,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "dos-slowhttptest": {
+    "flows": 6000,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "dos-slowloris": {
+    "flows": 5991,
+    "blocked": 0.9932,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "ftp-brute-force": {
+    "flows": 6000,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "ssh-brute-force": {
+    "flows": 6001,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "web-attacks": {
+    "flows": 168,
+    "blocked": 0.0298,
+    "by_slow": 0.0298,
+    "packets": 4
+   }
+  }
+ },
+ "both": {
+  "test network": {
+   "benign": {
+    "flows": 4318,
+    "blocked": 0.0046,
+    "by_slow": 0.0014,
+    "packets": 1
+   },
+   "brute-force": {
+    "flows": 3797,
+    "blocked": 1.0,
+    "by_slow": 0.0379,
+    "packets": 1
+   },
+   "http-flood": {
+    "flows": 2931,
+    "blocked": 0.9962,
+    "by_slow": 0.0177,
+    "packets": 1
+   },
+   "port-scan": {
+    "flows": 4338,
+    "blocked": 0.9959,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "slowloris": {
+    "flows": 4402,
+    "blocked": 1.0,
+    "by_slow": 0.0286,
+    "packets": 1
+   },
+   "udp-flood": {
+    "flows": 2886,
+    "blocked": 0.9033,
+    "by_slow": 0.0,
+    "packets": 1
+   }
+  },
+  "public": {
+   "benign": {
+    "flows": 29915,
+    "blocked": 0.0001,
+    "by_slow": 0.0,
+    "packets": 8
+   },
+   "bot": {
+    "flows": 5998,
+    "blocked": 0.9917,
+    "by_slow": 0.7594,
+    "packets": 4
+   },
+   "dos-goldeneye": {
+    "flows": 6225,
+    "blocked": 0.991,
+    "by_slow": 0.0037,
+    "packets": 1
+   },
+   "dos-hulk": {
+    "flows": 6225,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "dos-slowhttptest": {
+    "flows": 6000,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "dos-slowloris": {
+    "flows": 5991,
+    "blocked": 0.9995,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "ftp-brute-force": {
+    "flows": 6000,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "ssh-brute-force": {
+    "flows": 6001,
+    "blocked": 1.0,
+    "by_slow": 0.0,
+    "packets": 1
+   },
+   "web-attacks": {
+    "flows": 168,
+    "blocked": 1.0,
+    "by_slow": 0.994,
+    "packets": 4
+   }
+  }
+ },
+ "simple rule": {
+  "limit": 222,
+  "blocked": {
+   "benign": 0.0,
+   "brute-force": 0.4854,
+   "http-flood": 0.7049,
+   "port-scan": 0.5415,
+   "slowloris": 0.9993,
+   "udp-flood": 0.5437
+  }
+ }
+}

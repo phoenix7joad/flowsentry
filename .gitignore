@@ -1,0 +1,6 @@
+build/
+.venv/
+data/cic2018
+__pycache__/
+*.bin
+.pytest_cache/

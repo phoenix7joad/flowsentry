@@ -1,0 +1,335 @@
+{
+ "http-flood": {
+  "off": {
+   "attack": {
+    "tried": 4145,
+    "done": 4132,
+    "done_per_s": 413.2
+   },
+   "users": {
+    "requests": 713,
+    "failed": 0.0,
+    "median_ms": 0.5,
+    "p99_ms": 31.9
+   }
+  },
+  "flows only": {
+   "attack": {
+    "tried": 3010,
+    "done": 2,
+    "done_per_s": 0.2
+   },
+   "users": {
+    "requests": 723,
+    "failed": 0.0014,
+    "median_ms": 0.7,
+    "p99_ms": 32.5
+   },
+   "attack_flows": {
+    "flows": 4082,
+    "blocked": 4081
+   },
+   "user_flows": {
+    "flows": 819,
+    "blocked": 4
+   },
+   "blocked_addresses": [],
+   "asked_slow": 109,
+   "slow_ms": 1.49
+  },
+  "on": {
+   "attack": {
+    "tried": 3014,
+    "done": 2,
+    "done_per_s": 0.2
+   },
+   "users": {
+    "requests": 770,
+    "failed": 0.0013,
+    "median_ms": 0.8,
+    "p99_ms": 32.8
+   },
+   "attack_flows": {
+    "flows": 80,
+    "blocked": 77
+   },
+   "user_flows": {
+    "flows": 820,
+    "blocked": 3
+   },
+   "blocked_addresses": [
+    "10.2.0.1",
+    "10.2.0.2",
+    "10.2.0.3",
+    "10.2.0.4"
+   ],
+   "asked_slow": 92,
+   "slow_ms": 1.34
+  }
+ },
+ "brute-force": {
+  "off": {
+   "attack": {
+    "tried": 1770,
+    "done": 1761,
+    "done_per_s": 176.1
+   },
+   "users": {
+    "requests": 720,
+    "failed": 0.0,
+    "median_ms": 0.6,
+    "p99_ms": 31.9
+   }
+  },
+  "flows only": {
+   "attack": {
+    "tried": 1261,
+    "done": 3,
+    "done_per_s": 0.3
+   },
+   "users": {
+    "requests": 650,
+    "failed": 0.0046,
+    "median_ms": 0.8,
+    "p99_ms": 32.3
+   },
+   "attack_flows": {
+    "flows": 1725,
+    "blocked": 1723
+   },
+   "user_flows": {
+    "flows": 772,
+    "blocked": 4
+   },
+   "blocked_addresses": [],
+   "asked_slow": 83,
+   "slow_ms": 1.55
+  },
+  "on": {
+   "attack": {
+    "tried": 1262,
+    "done": 0,
+    "done_per_s": 0.0
+   },
+   "users": {
+    "requests": 651,
+    "failed": 0.0,
+    "median_ms": 0.7,
+    "p99_ms": 32.5
+   },
+   "attack_flows": {
+    "flows": 35,
+    "blocked": 28
+   },
+   "user_flows": {
+    "flows": 761,
+    "blocked": 5
+   },
+   "blocked_addresses": [
+    "10.2.0.1",
+    "10.2.0.2"
+   ],
+   "asked_slow": 88,
+   "slow_ms": 1.45
+  }
+ },
+ "slowloris": {
+  "off": {
+   "attack": {
+    "tried": 929,
+    "done": 557,
+    "done_per_s": 55.7
+   },
+   "users": {
+    "requests": 119,
+    "failed": 0.2521,
+    "median_ms": 33.7,
+    "p99_ms": 4714.1
+   }
+  },
+  "flows only": {
+   "attack": {
+    "tried": 927,
+    "done": 32,
+    "done_per_s": 3.2
+   },
+   "users": {
+    "requests": 633,
+    "failed": 0.0,
+    "median_ms": 0.8,
+    "p99_ms": 32.8
+   },
+   "attack_flows": {
+    "flows": 917,
+    "blocked": 917
+   },
+   "user_flows": {
+    "flows": 736,
+    "blocked": 1
+   },
+   "blocked_addresses": [],
+   "asked_slow": 61,
+   "slow_ms": 1.67
+  },
+  "on": {
+   "attack": {
+    "tried": 925,
+    "done": 26,
+    "done_per_s": 2.6
+   },
+   "users": {
+    "requests": 693,
+    "failed": 0.0043,
+    "median_ms": 0.8,
+    "p99_ms": 32.6
+   },
+   "attack_flows": {
+    "flows": 55,
+    "blocked": 16
+   },
+   "user_flows": {
+    "flows": 786,
+    "blocked": 5
+   },
+   "blocked_addresses": [
+    "10.2.0.1",
+    "10.2.0.2"
+   ],
+   "asked_slow": 51,
+   "slow_ms": 2.16
+  }
+ },
+ "port-scan": {
+  "off": {
+   "attack": {
+    "tried": 2969,
+    "done": 2969,
+    "done_per_s": 296.9
+   },
+   "users": {
+    "requests": 661,
+    "failed": 0.0,
+    "median_ms": 0.7,
+    "p99_ms": 32.3
+   }
+  },
+  "flows only": {
+   "attack": {
+    "tried": 2990,
+    "done": 2,
+    "done_per_s": 0.2
+   },
+   "users": {
+    "requests": 727,
+    "failed": 0.0041,
+    "median_ms": 0.7,
+    "p99_ms": 32.4
+   },
+   "attack_flows": {
+    "flows": 2990,
+    "blocked": 2988
+   },
+   "user_flows": {
+    "flows": 807,
+    "blocked": 5
+   },
+   "blocked_addresses": [],
+   "asked_slow": 21,
+   "slow_ms": 2.16
+  },
+  "on": {
+   "attack": {
+    "tried": 2978,
+    "done": 2,
+    "done_per_s": 0.2
+   },
+   "users": {
+    "requests": 651,
+    "failed": 0.0031,
+    "median_ms": 0.8,
+    "p99_ms": 32.7
+   },
+   "attack_flows": {
+    "flows": 22,
+    "blocked": 20
+   },
+   "user_flows": {
+    "flows": 754,
+    "blocked": 4
+   },
+   "blocked_addresses": [
+    "10.2.0.1"
+   ],
+   "asked_slow": 40,
+   "slow_ms": 2.29
+  }
+ },
+ "udp-flood": {
+  "off": {
+   "attack": {
+    "tried": 6125,
+    "done": 6125,
+    "done_per_s": 612.5
+   },
+   "users": {
+    "requests": 698,
+    "failed": 0.0,
+    "median_ms": 0.7,
+    "p99_ms": 31.8
+   }
+  },
+  "flows only": {
+   "attack": {
+    "tried": 5623,
+    "done": 25,
+    "done_per_s": 2.5
+   },
+   "users": {
+    "requests": 685,
+    "failed": 0.0044,
+    "median_ms": 0.7,
+    "p99_ms": 32.5
+   },
+   "attack_flows": {
+    "flows": 5534,
+    "blocked": 5509
+   },
+   "user_flows": {
+    "flows": 775,
+    "blocked": 6
+   },
+   "blocked_addresses": [],
+   "asked_slow": 26,
+   "slow_ms": 2.01
+  },
+  "on": {
+   "attack": {
+    "tried": 5510,
+    "done": 24,
+    "done_per_s": 2.4
+   },
+   "users": {
+    "requests": 646,
+    "failed": 0.0046,
+    "median_ms": 0.8,
+    "p99_ms": 32.7
+   },
+   "attack_flows": {
+    "flows": 104,
+    "blocked": 80
+   },
+   "user_flows": {
+    "flows": 753,
+    "blocked": 6
+   },
+   "blocked_addresses": [
+    "10.2.0.1",
+    "10.2.0.2",
+    "10.2.0.3",
+    "10.2.0.4"
+   ],
+   "asked_slow": 32,
+   "slow_ms": 2.55
+  }
+ }
+}

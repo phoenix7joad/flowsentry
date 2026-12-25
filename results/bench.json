@@ -1,0 +1,41 @@
+{
+ "ns_per_packet": {
+  "not IP, passed on at once": 8,
+  "flow and host counters, no model": 89,
+  "packet of a known flow, model loaded": 84,
+  "first packet of a flow, no model": 671,
+  "first packet of a flow, 16 trees walked": 1116
+ },
+ "transfer": {
+  "off": [
+   {
+    "gbit_per_s": 8.15,
+    "sent_again": 820
+   },
+   {
+    "gbit_per_s": 1.0,
+    "sent_again": 0
+   }
+  ],
+  "empty program": [
+   {
+    "gbit_per_s": 6.15,
+    "sent_again": 62
+   },
+   {
+    "gbit_per_s": 1.0,
+    "sent_again": 0
+   }
+  ],
+  "flowsentry": [
+   {
+    "gbit_per_s": 6.29,
+    "sent_again": 0
+   },
+   {
+    "gbit_per_s": 1.0,
+    "sent_again": 0
+   }
+  ]
+ }
+}

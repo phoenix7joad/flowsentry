@@ -1,0 +1,165 @@
+{
+ "limits": [
+  941,
+  716,
+  611
+ ],
+ "both": {
+  "background": {
+   "flows": 34936,
+   "blocked": 0.1441,
+   "by_slow": 0.0309,
+   "packets": 16
+  },
+  "benign": {
+   "flows": 29915,
+   "blocked": 0.0008,
+   "by_slow": 0.0003,
+   "packets": 4
+  },
+  "bot": {
+   "flows": 5998,
+   "blocked": 0.9972,
+   "by_slow": 0.1325,
+   "packets": 1
+  },
+  "dos-goldeneye": {
+   "flows": 6225,
+   "blocked": 0.9897,
+   "by_slow": 0.0021,
+   "packets": 1
+  },
+  "dos-hulk": {
+   "flows": 6225,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "dos-slowhttptest": {
+   "flows": 6000,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "dos-slowloris": {
+   "flows": 5991,
+   "blocked": 0.9972,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "ftp-brute-force": {
+   "flows": 6000,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "ssh-brute-force": {
+   "flows": 6001,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "web-attacks": {
+   "flows": 168,
+   "blocked": 1.0,
+   "by_slow": 0.2024,
+   "packets": 2
+  }
+ },
+ "fast_only": {
+  "background": {
+   "flows": 34936,
+   "blocked": 0.122,
+   "by_slow": 0.0,
+   "packets": 16
+  },
+  "benign": {
+   "flows": 29915,
+   "blocked": 0.0008,
+   "by_slow": 0.0,
+   "packets": 8
+  },
+  "bot": {
+   "flows": 5998,
+   "blocked": 0.8763,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "dos-goldeneye": {
+   "flows": 6225,
+   "blocked": 0.9897,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "dos-hulk": {
+   "flows": 6225,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "dos-slowhttptest": {
+   "flows": 6000,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "dos-slowloris": {
+   "flows": 5991,
+   "blocked": 0.9972,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "ftp-brute-force": {
+   "flows": 6000,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "ssh-brute-force": {
+   "flows": 6001,
+   "blocked": 1.0,
+   "by_slow": 0.0,
+   "packets": 1
+  },
+  "web-attacks": {
+   "flows": 168,
+   "blocked": 0.8095,
+   "by_slow": 0.0,
+   "packets": 2
+  }
+ },
+ "unseen": {
+  "bot": {
+   "blocked": 0.4818,
+   "false_alarms": 0.0003
+  },
+  "dos-goldeneye": {
+   "blocked": 0.8039,
+   "false_alarms": 0.0009
+  },
+  "dos-hulk": {
+   "blocked": 1.0,
+   "false_alarms": 0.0008
+  },
+  "dos-slowhttptest": {
+   "blocked": 1.0,
+   "false_alarms": 0.0007
+  },
+  "dos-slowloris": {
+   "blocked": 0.5557,
+   "false_alarms": 0.0007
+  },
+  "ftp-brute-force": {
+   "blocked": 1.0,
+   "false_alarms": 0.0008
+  },
+  "ssh-brute-force": {
+   "blocked": 1.0,
+   "false_alarms": 0.0008
+  },
+  "web-attacks": {
+   "blocked": 0.2083,
+   "false_alarms": 0.011
+  }
+ }
+}

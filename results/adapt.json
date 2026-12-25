@@ -1,0 +1,638 @@
+{
+ "search against the first design": {
+  "best": [
+   {
+    "rate": 300,
+    "sources": 1,
+    "per_connection": 20,
+    "padding": 300,
+    "jitter": 0.0,
+    "think": 0.0
+   },
+   4281.2
+  ],
+  "tried": [
+   {
+    "setting": {
+     "rate": 10,
+     "sources": 1,
+     "per_connection": 1,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.15
+    },
+    "tried": 21,
+    "done": 16,
+    "done_per_s": 3.2
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 4,
+     "per_connection": 1,
+     "padding": 100,
+     "jitter": 0.5,
+     "think": 0.4
+    },
+    "tried": 76,
+    "done": 64,
+    "done_per_s": 12.8
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 10,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 2710,
+    "done": 2189,
+    "done_per_s": 437.8
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.5,
+     "think": 0.05
+    },
+    "tried": 1296,
+    "done": 1275,
+    "done_per_s": 255.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 10,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.5,
+     "think": 0.0
+    },
+    "tried": 2753,
+    "done": 2189,
+    "done_per_s": 437.8
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 1,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 21683,
+    "done": 21406,
+    "done_per_s": 4281.2
+   },
+   {
+    "setting": {
+     "rate": 20,
+     "sources": 1,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 291,
+    "done": 249,
+    "done_per_s": 49.8
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 1,
+     "per_connection": 1,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 1304,
+    "done": 1260,
+    "done_per_s": 252.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 20,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 5112,
+    "done": 4689,
+    "done_per_s": 937.8
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 1,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 1.0,
+     "think": 0.0
+    },
+    "tried": 19494,
+    "done": 19141,
+    "done_per_s": 3828.2
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 1,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.5,
+     "think": 0.0
+    },
+    "tried": 21664,
+    "done": 21370,
+    "done_per_s": 4274.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 1,
+     "per_connection": 20,
+     "padding": 100,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 761,
+    "done": 304,
+    "done_per_s": 60.8
+   }
+  ]
+ },
+ "search against the complete system": {
+  "best": [
+   {
+    "rate": 300,
+    "sources": 20,
+    "per_connection": 20,
+    "padding": 300,
+    "jitter": 1.0,
+    "think": 0.0
+   },
+   2859.0
+  ],
+  "tried": [
+   {
+    "setting": {
+     "rate": 10,
+     "sources": 1,
+     "per_connection": 1,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.15
+    },
+    "tried": 47,
+    "done": 47,
+    "done_per_s": 9.4
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 4,
+     "per_connection": 1,
+     "padding": 100,
+     "jitter": 0.5,
+     "think": 0.4
+    },
+    "tried": 76,
+    "done": 64,
+    "done_per_s": 12.8
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 10,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 2668,
+    "done": 2104,
+    "done_per_s": 420.8
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.5,
+     "think": 0.05
+    },
+    "tried": 1312,
+    "done": 1285,
+    "done_per_s": 257.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 10,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.5,
+     "think": 0.0
+    },
+    "tried": 2603,
+    "done": 2024,
+    "done_per_s": 404.8
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 1,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 463,
+    "done": 0,
+    "done_per_s": 0.0
+   },
+   {
+    "setting": {
+     "rate": 20,
+     "sources": 10,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 1656,
+    "done": 1634,
+    "done_per_s": 326.8
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 10,
+     "per_connection": 1,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 470,
+    "done": 160,
+    "done_per_s": 32.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 20,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 5012,
+    "done": 4565,
+    "done_per_s": 913.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 20,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 1.0,
+     "think": 0.0
+    },
+    "tried": 14796,
+    "done": 14295,
+    "done_per_s": 2859.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 20,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 11529,
+    "done": 11205,
+    "done_per_s": 2241.0
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 20,
+     "per_connection": 20,
+     "padding": 100,
+     "jitter": 1.0,
+     "think": 0.0
+    },
+    "tried": 9841,
+    "done": 9331,
+    "done_per_s": 1866.2
+   }
+  ]
+ },
+ "search against the complete system after retraining": {
+  "best": [
+   {
+    "rate": 40,
+    "sources": 20,
+    "per_connection": 8,
+    "padding": 500,
+    "jitter": 1.0,
+    "think": 0.05
+   },
+   281.6
+  ],
+  "tried": [
+   {
+    "setting": {
+     "rate": 10,
+     "sources": 1,
+     "per_connection": 1,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.15
+    },
+    "tried": 21,
+    "done": 16,
+    "done_per_s": 3.2
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 4,
+     "per_connection": 1,
+     "padding": 100,
+     "jitter": 0.5,
+     "think": 0.4
+    },
+    "tried": 77,
+    "done": 63,
+    "done_per_s": 12.6
+   },
+   {
+    "setting": {
+     "rate": 300,
+     "sources": 10,
+     "per_connection": 20,
+     "padding": 300,
+     "jitter": 0.0,
+     "think": 0.0
+    },
+    "tried": 1333,
+    "done": 701,
+    "done_per_s": 140.2
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.5,
+     "think": 0.05
+    },
+    "tried": 1209,
+    "done": 1146,
+    "done_per_s": 229.2
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.0,
+     "think": 0.05
+    },
+    "tried": 1323,
+    "done": 1289,
+    "done_per_s": 257.8
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 1,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.0,
+     "think": 0.05
+    },
+    "tried": 170,
+    "done": 83,
+    "done_per_s": 16.6
+   },
+   {
+    "setting": {
+     "rate": 20,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.0,
+     "think": 0.05
+    },
+    "tried": 729,
+    "done": 720,
+    "done_per_s": 144.0
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 1,
+     "padding": 500,
+     "jitter": 0.0,
+     "think": 0.05
+    },
+    "tried": 194,
+    "done": 191,
+    "done_per_s": 38.2
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 10,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.0,
+     "think": 0.05
+    },
+    "tried": 939,
+    "done": 882,
+    "done_per_s": 176.4
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 1.0,
+     "think": 0.05
+    },
+    "tried": 1436,
+    "done": 1408,
+    "done_per_s": 281.6
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 500,
+     "jitter": 0.0,
+     "think": 0.05
+    },
+    "tried": 1357,
+    "done": 1328,
+    "done_per_s": 265.6
+   },
+   {
+    "setting": {
+     "rate": 40,
+     "sources": 20,
+     "per_connection": 8,
+     "padding": 100,
+     "jitter": 1.0,
+     "think": 0.05
+    },
+    "tried": 1289,
+    "done": 1235,
+    "done_per_s": 247.0
+   }
+  ]
+ },
+ "strongest setting": {
+  "rate": 300,
+  "sources": 1,
+  "per_connection": 20,
+  "padding": 300,
+  "jitter": 0.0,
+  "think": 0.0
+ },
+ "same setting": {
+  "no detector": {
+   "attack": {
+    "tried": 44567,
+    "done": 44178,
+    "done_per_s": 4417.8
+   },
+   "users": {
+    "requests": 391,
+    "failed": 0.0,
+    "median_ms": 144.5,
+    "p99_ms": 974.2
+   }
+  },
+  "first design": {
+   "attack": {
+    "tried": 1928,
+    "done": 288,
+    "done_per_s": 28.8
+   },
+   "users": {
+    "requests": 605,
+    "failed": 0.0,
+    "median_ms": 0.9,
+    "p99_ms": 32.5
+   },
+   "attack_flows": {
+    "flows": 2226,
+    "blocked": 2212
+   },
+   "user_flows": {
+    "flows": 745,
+    "blocked": 1
+   },
+   "blocked_addresses": [],
+   "asked_slow": 43,
+   "slow_ms": 2.14
+  },
+  "asking again": {
+   "attack": {
+    "tried": 14585,
+    "done": 13290,
+    "done_per_s": 1329.0
+   },
+   "users": {
+    "requests": 543,
+    "failed": 0.0018,
+    "median_ms": 1.1,
+    "p99_ms": 377.6
+   },
+   "attack_flows": {
+    "flows": 2364,
+    "blocked": 1749
+   },
+   "user_flows": {
+    "flows": 710,
+    "blocked": 2
+   },
+   "blocked_addresses": [],
+   "asked_slow": 27,
+   "slow_ms": 2.42
+  },
+  "complete system": {
+   "attack": {
+    "tried": 1616,
+    "done": 0,
+    "done_per_s": 0.0
+   },
+   "users": {
+    "requests": 595,
+    "failed": 0.0,
+    "median_ms": 0.9,
+    "p99_ms": 33.0
+   },
+   "attack_flows": {
+    "flows": 213,
+    "blocked": 111
+   },
+   "user_flows": {
+    "flows": 739,
+    "blocked": 1
+   },
+   "blocked_addresses": [
+    "10.2.0.1"
+   ],
+   "asked_slow": 32,
+   "slow_ms": 2.34
+  },
+  "complete system, retrained": {
+   "attack": {
+    "tried": 1575,
+    "done": 32,
+    "done_per_s": 3.2
+   },
+   "users": {
+    "requests": 589,
+    "failed": 0.0,
+    "median_ms": 0.9,
+    "p99_ms": 36.3
+   },
+   "attack_flows": {
+    "flows": 24,
+    "blocked": 16
+   },
+   "user_flows": {
+    "flows": 708,
+    "blocked": 1
+   },
+   "blocked_addresses": [
+    "10.2.0.1"
+   ],
+   "asked_slow": 90,
+   "slow_ms": 2.18
+  }
+ }
+}
